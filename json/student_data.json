@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Abc",
+    "age": "25",
+    "city": "Goa"
+  },
+  {
+    "name": "Def",
+    "age": "30",
+    "city": "Agra"
+  },
+  {
+    "name": "Ghi",
+    "age": "35",
+    "city": "Delhi"
+  }
+]

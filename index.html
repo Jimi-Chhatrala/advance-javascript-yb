@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Async and Await</title>
+  </head>
+  <body>
+    <script>
+      /// Example 1
+      // async function test() {
+      //   return 'Hello test.';
+      // }
+
+      // test().then((result) => console.log(result));
+
+      /// Example 2
+      // const test2 = async () => 'Hello test 2.';
+
+      // test2().then((result) => console.log(result));
+
+      /// Example 3
+      // async function test3() {
+      //   console.log('2 : Message');
+      //   await console.log('3 : Message');
+      //   console.log('4 : Message');
+      // }
+
+      // console.log('1 : Message');
+      // test3();
+      // console.log('5 : Message');
+
+      /// Example 4
+      async function test4() {
+        try {
+          /// Way 1
+          console.log('2 : Message');
+          const response = await fetch('json/student_data.json');
+          console.log('3 : Message');
+          const students = await response.json();
+          console.log('4 : Message');
+          return students;
+        } catch (error) {
+          console.log(error);
+        }
+
+        /// Way 2
+        // return (await fetch('json/student_data.json')).json();
+      }
+
+      console.log('1 : Message');
+      // const test4Result = test4();
+      console.log('5 : Message');
+      // console.log('test4Result:', test4Result);
+      test4().then((res) => {
+        console.log(res);
+      });
+      // .catch((err) => {
+      //   console.log(err);
+      // });
+    </script>
+  </body>
+</html>
