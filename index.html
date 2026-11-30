@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Symbols</title>
+  </head>
+  <body>
+    <script>
+      const sym1 = Symbol('Hello');
+      const sym2 = Symbol('Hello');
+
+      console.log('sym1 == sym2:', sym1 == sym2);
+
+      console.log('sym1:', sym1);
+      alert(sym1.toString());
+      console.log('sym1.description:', sym1.description);
+
+      const str1 = 'Hello';
+      const str2 = 'Hello';
+
+      console.log('str1 == str2:', str1 == str2);
+
+      const age = Symbol('age');
+
+      const userData = {
+        name: 'John Doe',
+        class: 'MCA',
+      };
+
+      userData[age] = 25;
+      userData['gender'] = 'Male';
+
+      console.log('userData:', userData);
+      console.log('JSON.stringify(userData):', JSON.stringify(userData));
+      for (const key in userData) {
+        console.log('key:', key);
+      }
+      console.log('userData[name]:', userData['name']);
+      console.log('userData[age]:', userData[age]);
+    </script>
+  </body>
+</html>
