@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iterators</title>
+  </head>
+  <body>
+    <script>
+      const numArr = [100, 200, 300];
+      const str = 'Hello Universe';
+
+      // for (let char of str) {
+      //   console.log(char);
+      // }
+
+      // const iter = numArr[Symbol.iterator]();
+      const iter = str[Symbol.iterator]();
+
+      // iter.next();
+      // console.log(iter.next().value);
+      // console.log(iter.next().done);
+      // console.log(iter.next().done);
+
+      // let result = iter.next();
+
+      // while (!result.done) {
+      //   console.log(result.value);
+      //   result = iter.next();
+      // }
+
+      // Custom Iterator logic
+
+      function numberIterator(arr) {
+        let nextNum = 0;
+
+        return {
+          next() {
+            if (nextNum < arr.length) {
+              return {
+                value: arr[nextNum++],
+                done: false,
+              };
+            } else {
+              return { done: true };
+            }
+          },
+        };
+      }
+      const numbers = [1, 2, 3, 4, 5, 6, 8];
+      const numItr = numberIterator(numbers);
+
+      console.log(numItr.next().value);
+      console.log(numItr.next().value);
+      console.log(numItr.next().value);
+      console.log(numItr.next().value);
+      console.log(numItr.next().value);
+      console.log(numItr.next().value);
+      console.log(numItr.next().done);
+    </script>
+  </body>
+</html>
