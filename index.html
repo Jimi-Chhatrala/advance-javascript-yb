@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generators</title>
+  </head>
+  <body>
+    <script>
+      function* generateIt() {
+        yield 'HTML';
+        yield 'CSS';
+        yield 'JS';
+        yield 'React';
+
+        // yield 55;
+        // yield* ['HTML', 'CSS', 'JS'];
+
+        // const yieldArr = [yield,yield,yield];
+        // console.log(`Result: ${yieldArr[2]}`);
+
+        // let resultForYield1 = (yield) * 10;
+        // console.log(`Result: ${resultForYield1}`);
+
+        // let resultForYield2 = (yield) * 10;
+        // console.log(`Result: ${resultForYield2}`);
+
+        // let nextNum = 0;
+        // while(true) {
+        //   yield(nextNum++);
+        // }
+
+        // console.log('First message');
+        // yield 'Yield No. 1';
+        // console.log('Second message');
+        // yield 'Yield No. 2';
+        // yield 'Yield No. 3';
+      }
+
+      let g = generateIt();
+      // console.log(g.next());
+      // g.next();
+      // console.log(g.next());
+
+      // for (const value of g) {
+      //   if (value > 10) break;
+      //   console.log(value);
+      // }
+
+      // g.next();
+      // g.next(2);
+      // g.next(4);
+
+      // g.next();
+      // g.next('HTML');
+      // g.next('CSS');
+      // g.next('JS');
+
+      // console.log(g.next().value);
+      // console.log(g.next().value);
+      // console.log(g.next().value);
+      // console.log(g.next().value);
+
+      // console.log(g.next().value);
+      // console.log(g.next().value);
+      // console.log([...g]);
+
+      console.log(g.next().value);
+      console.log(g.return('Ending Now'));
+      console.log(g.next().value);
+    </script>
+  </body>
+</html>
