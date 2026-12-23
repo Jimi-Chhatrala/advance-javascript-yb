@@ -18,3 +18,4 @@
 # 17-symbols
 # 18-iterators
 # 19-generators
+# 20-strict-mode

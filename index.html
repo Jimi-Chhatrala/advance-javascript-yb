@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strict Mode</title>
+  </head>
+  <body>
+    <script>
+      // "use strict";
+
+      // Example 1
+      // a = 10;
+      let a = 10;
+      console.log(a);
+
+      // Example 2
+      let a1 = 11;
+
+      function test1() {
+        // b1 = 20;
+        let b1 = 20;
+      }
+      test1();
+
+      // Example 3
+      a2 = 21;
+
+      function test2() {
+        // "use strict";
+        // b2 = 25
+        let b2 = 25;
+      }
+
+      test2();
+
+      // Example 4
+      ('use strict');
+      function test3(a, b, b) {
+        console.log(a, b, b);
+        console.log(a + b + b);
+      }
+
+      test3(1, 2, 3);
+    </script>
+  </body>
+</html>
